@@ -1,0 +1,75 @@
+## Taylor Varoglu
+ <br />
+
+*** *** ***
+```python
+class TaylorVaroglu:
+
+  def __init__(self) -> None:
+    self._title = "Senior Software Engineer"
+    self._industry = "EdTech"
+
+  @property
+  def _full_name(self) -> str:
+    return f"{self.__class__.__name__[:6]} {self.__class__.__name__[6:]}"
+
+  def introduce(self) -> str:
+    print(f"Hello! My name is {self._full_name}.")
+    print(f"I'm a highly motivated {self._title} working in {self._industry}.")
+    print("Nice to meet you!")
+
+
+if __name__ == '__main__':
+  tv = TaylorVaroglu()
+  tv.introduce()
+```
+
+
+## SKILLS
+### LANGUAGES
+<p>
+  <img src="https://img.shields.io/badge/Python-1572B6.svg?&style=plastic&logo=python&logoColor=yellow" />
+  <img src="https://img.shields.io/badge/JavaScript-f5ef42.svg?&style=plastic&logo=JavaScript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-0EB201.svg?&style=plastic&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-0EB201.svg?&style=plastic&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ruby-CC0000.svg?&style=plastic&logo=ruby&logoColor=white" />
+  <img src="https://img.shields.io/badge/ActiveRecord-CC0000.svg?&style=plastic&logo=rubyonrails&logoColor=white" />
+</p>
+
+### FRAMEWORKS
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-00966c.svg?&style=plastic&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20.svg?&style=plastic&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ruby%20on%20Rails-b81818.svg?&style=plastic&logo=rubyonrails&logoColor=white" />
+</p>
+
+### TOOLS
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032.svg?&style=plastic&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717.svg?&style=plastic&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6E4F.svg?&style=plastic&logo=postman&logoColor=white" />
+  </br>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?&style=plastic&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-4169E1.svg?&style=plastic&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-FF6E4F.svg?&style=plastic&logo=amazon&logoColor=white" />
+</p>
+
+### PROCESSES
+<p>
+  <img src="https://img.shields.io/badge/OOP-b81818.svg?&style=plastic&logo=OOP&logoColor=white" />
+  <img src="https://img.shields.io/badge/TDD-b87818.svg?&style=plastic&logo=TDD&logoColor=white" />
+  <img src="https://img.shields.io/badge/MVC-b8b018.svg?&style=plastic&logo=MVC&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST-33b818.svg?&style=plastic&logo=REST&logoColor=white" />  
+</p>
+</br>
+
+[![Taylor's github stats](https://github-readme-stats.vercel.app/api?username=tvaroglu-strongmind&count_private=true&include_all_commits=true&show_icons=true&theme=synthwave)](https://github.com/tvaroglu-strongmind/)
+
+<!-- <details close> -->
+<!-- <summary>MOST USED LANGUAGES</summary> -->
+<br>
+<p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tvaroglu-strongmind&theme=synthwave&layout=compact">
+<p/>
+<!-- </details>
+ -->
