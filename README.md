@@ -11,9 +11,10 @@ class TaylorVaroglu:
 
   @property
   def _full_name(self) -> str:
-    return f"{self.__class__.__name__[:6]} {self.__class__.__name__[6:]}"
+    class_name = self.__class__.__name__
+    return f"{class_name[:6]} {class_name[6:]}"
 
-  def introduce(self) -> str:
+  def introduce(self) -> None:
     print(f"Hello! My name is {self._full_name}.")
     print(f"I'm a highly motivated {self._title} working in {self._industry}.")
     print("Nice to meet you!")
@@ -68,8 +69,8 @@ if __name__ == '__main__':
 <!-- <details close> -->
 <!-- <summary>MOST USED LANGUAGES</summary> -->
 <br>
-<p>
+<!-- <p>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tvaroglu-strongmind&theme=synthwave&layout=compact">
-<p/>
+<p/> -->
 <!-- </details>
  -->
